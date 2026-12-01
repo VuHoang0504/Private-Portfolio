@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio của Vũ Hoàng, sinh viên Công nghệ thông tin theo hướng Kỹ thuật phần mềm.">
+  <meta name="theme-color" content="#f4f5fb">
+  <title>Vũ Hoàng | Portfolio</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('portfolio-theme');
+      document.documentElement.dataset.theme = ['light', 'dark'].includes(theme)
+        ? theme
+        : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    } catch {
+      document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches
+        ? 'dark' : 'light';
+    }
+  </script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-copy="skip"></a>
+  <header class="site-header shell">
+    <a class="wordmark" href="#home" aria-label="Vũ Hoàng">
+      <span class="brand-mark" aria-hidden="true">vh.</span><span>Vũ Hoàng</span>
+    </a>
+    <div class="preferences">
+      <div class="language-control" role="group" data-label="language">
+        <button type="button" data-language="vi" aria-label="Tiếng Việt" aria-pressed="true">VI</button>
+        <button type="button" data-language="en" aria-label="English" aria-pressed="false">EN</button>
+      </div>
+      <button class="theme-button" type="button">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" id="home" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <p class="hero-role" data-copy="role"></p>
+        <h1 id="home-title" tabindex="-1">Vũ Hoàng<span aria-hidden="true"></span></h1>
+        <p class="hero-description" data-copy="intro"></p>
+        <ul class="hero-profiles">
+          <li>
+            <a href="https://github.com/VuHoang0504" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.39-1.22.71-1.5-2.5-.28-5.12-1.25-5.12-5.56 0-1.23.44-2.23 1.16-3.02-.12-.29-.5-1.43.11-2.98 0 0 .94-.3 3.09 1.15a10.7 10.7 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.69.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/>
+              </svg>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/vu-hoang-bl-552447420/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill-rule="evenodd" d="M3.75 1.5h16.5a2.25 2.25 0 0 1 2.25 2.25v16.5a2.25 2.25 0 0 1-2.25 2.25H3.75a2.25 2.25 0 0 1-2.25-2.25V3.75A2.25 2.25 0 0 1 3.75 1.5ZM5.1 9.5h3.1v9.4H5.1V9.5Zm1.55-4.4a1.78 1.78 0 1 0 0 3.56 1.78 1.78 0 0 0 0-3.56Zm3.42 13.8h3.1v-4.66c0-1.23.55-2.04 1.66-2.04 1 0 1.44.72 1.44 2.04v4.66h3.1v-5.67c0-2.67-1.42-3.97-3.41-3.97-1.37 0-2.31.63-2.79 1.39V9.5h-3.1v9.4Z"/>
+              </svg>
+              LinkedIn
+            </a>
+          </li>
+        </ul>
+        <div class="actions">
+          <a class="button button-primary" href="#projects" data-copy="viewProjects"></a>
+          <a class="button button-secondary" href="assets/vu-hoang-cv.pdf" download="Vu-Hoang-CV.pdf">
+            <span class="icon icon-download" aria-hidden="true"></span>
+            <span data-copy="download"></span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-portrait">
+        <img src="assets/vu-hoang-portrait.jpg" width="1124" height="1260" alt="Vũ Hoàng" fetchpriority="high">
+      </div>
+    </section>
+
+    <section class="section shell" id="skills" aria-labelledby="skills-title">
+      <div class="section-intro">
+        <h2 id="skills-title" tabindex="-1" data-copy="skills"></h2>
+        <p data-copy="skillsIntro"></p>
+      </div>
+      <div class="skills-list">
+        <div class="skill-row">
+          <h3 data-copy="programming"></h3>
+          <ul class="tags"><li>Java</li><li>JavaScript</li><li>C</li><li>C#</li></ul>
+        </div>
+        <div class="skill-row">
+          <h3 data-copy="frameworks"></h3>
+          <ul class="tags"><li>React</li><li>Spring Boot</li><li>Tailwind CSS</li><li>Vite</li></ul>
+        </div>
+        <div class="skill-row">
+          <h3 data-copy="databases"></h3>
+          <ul class="tags"><li>MySQL</li><li>MongoDB</li></ul>
+        </div>
+        <div class="skill-row">
+          <h3 data-copy="foundations"></h3>
+          <ul class="tags"><li>OOP</li><li>DSA</li><li>HTTP / REST API</li><li data-copy="networking"></li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shell projects" id="projects" aria-labelledby="projects-title">
+      <div class="section-intro">
+        <h2 id="projects-title" tabindex="-1" data-copy="projects"></h2>
+        <p data-copy="projectsIntro"></p>
+      </div>
+      <article class="project project-job">
+        <div class="project-cover job-cover" aria-hidden="true">
+          <span class="job-sheet sheet-back"></span>
+          <span class="job-sheet sheet-front"><i></i><i></i><i></i></span>
+          <span class="job-mark">J<span>.</span></span>
+        </div>
+        <div class="project-details">
+          <h3>Jobtimize</h3>
+          <p class="project-role" data-copy="jobRole"></p>
+          <p data-copy="jobDescription"></p>
+          <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>MSSQL</li><li>AI Matcher</li></ul>
+        </div>
+      </article>
+      <article class="project project-game">
+        <div class="project-cover game-cover" aria-hidden="true">
+          <span class="game-sun"></span>
+          <span class="game-field"></span>
+          <span class="game-lane"></span>
+          <span class="game-mark">ĐỒNG BÒ<br>RUSH</span>
+        </div>
+        <div class="project-details">
+          <h3>ĐỒNG BÒ RUSH</h3>
+          <p class="project-role" data-copy="gameRole"></p>
+          <p data-copy="gameDescription"></p>
+          <ul class="tags"><li>Vite</li><li>React</li><li>TypeScript</li><li>Three.js</li></ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="section shell" id="about" aria-labelledby="about-title">
+      <div class="about-layout">
+        <div class="section-intro">
+          <h2 id="about-title" tabindex="-1" data-copy="about"></h2>
+        </div>
+        <div class="about-details">
+          <p class="about-lead" data-copy="aboutLead"></p>
+          <p data-copy="aboutDetail"></p>
+          <div class="education">
+            <span class="education-mark" aria-hidden="true"></span>
+            <div><strong data-copy="university"></strong><p data-copy="degree"></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact shell" id="contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div class="section-intro">
+          <h2 id="contact-title" tabindex="-1" data-copy="contact"></h2>
+          <p data-copy="contactIntro"></p>
+        </div>
+        <ul class="contact-list">
+          <li><a href="mailto:bilevuhoang2006@gmail.com">bilevuhoang2006@gmail.com</a></li>
+          <li><a href="https://github.com/VuHoang0504" target="_blank" rel="noopener noreferrer">GitHub <span class="contact-handle">/ VuHoang0504</span></a></li>
+          <li><a href="https://www.linkedin.com/in/vu-hoang-bl-552447420/" target="_blank" rel="noopener noreferrer">LinkedIn <span class="contact-handle">/ Vũ Hoàng</span></a></li>
+          <li data-copy="location"></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer shell"><span>Vũ Hoàng</span><a href="#home" data-copy="backToTop"></a></footer>
+  <nav class="contents" data-label="contents">
+    <ul>
+      <li><a href="#home" data-copy="home" aria-current="location">Trang đầu</a></li>
+      <li><a href="#skills" data-copy="navSkills">Kỹ năng</a></li>
+      <li><a href="#projects" data-copy="navProjects">Dự án</a></li>
+      <li><a href="#about" data-copy="navAbout">Về mình</a></li>
+      <li><a href="#contact" data-copy="navContact">Liên hệ</a></li>
+    </ul>
+  </nav>
+</body>
+</html>
